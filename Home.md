@@ -1,0 +1,1 @@
+Welcome to the Star Wars 5e repository! Here you can learn about different things in the SW universe that are considered necessary knowledge in order to properly utilize the conversion and the subsequent adventures.
