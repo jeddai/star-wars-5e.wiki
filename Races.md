@@ -782,9 +782,9 @@ Your Trandoshan character has many different attributes that might be useful in 
 ### Twi'lek Names
 Names
 
-**Male Names: **
+**Male Names:**
 
-**Female Names: **
+**Female Names:**
 
 ### Twi'lek Traits
 Your Twi'lek character has many different attributes that might be useful in the field:
