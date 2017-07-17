@@ -1,7 +1,28 @@
+<a name="top"></a>
 # List/Links
 - [Arkanian](#arkanian)
 - [Bothan](#bothan)
 - [Chiss](#chiss)
+- [Dathomirian](#dathomirian)
+- [Droid](#droid)
+- [Dug](#dug)
+- [Duros](#duros)
+- [Gammorean](#gammorean)
+- [Geonosian](#geonosian)
+- [Gungan](#gungan)
+- [Human](#human)
+- [Jawa](#jawa)
+- [Kel Dor](#kel-dor)
+- [Lasat](#lasat)
+- [Mon Calamari](#mon-calamari)
+- [Nautolan](#nautolan)
+- [Rodian](#rodian)
+- [Togruta](#togruta)
+- [Trandoshan](#trandoshan)
+- [Twi'lek](#twilek)
+- [Weequay](#weequay)
+- [Wookiee](#wookiee)
+- [Zabrak](#zabrak)
 
 ## Arkanian<a name="arkanian"></a>
 Arkanians considered themselves the pinnacle of evolution, and as such many were distinctly arrogant. Arkanian scientists had been experts in genetic manipulation for millennia, and by the time of the Mandalorian Wars the species had been split into many sub-species, making it hard to determine exactly what a baseline Arkanian was. Most could pass for Human, though the most pure of blood had pure white eyes and four clawed digits on each hand.
@@ -51,6 +72,7 @@ The Arkanian Offshoots were a sub-species of the Arkanian race, genetically engi
 
 ***Hybrid.*** As a genetic hybrid, you have the skills of both arkanians and another race such as human or sephi. You are proficient with two skills of your choice.
 
+[Top](#top)
 <hr/>
 
 ## Bothans<a name="bothan"></a>
@@ -87,6 +109,7 @@ Your bothan character has many different attributes that might be useful in the 
 
 ***Languages.*** Basic, Bothan
 
+[Top](#top)
 <hr/>
 
 ## Chiss<a name="chiss"></a>
@@ -119,6 +142,7 @@ Your chiss character has many different attributes that might be useful:
 
 ***Languages.*** Cheunh, Basic
 
+[Top](#top)
 <hr/>
 
 ## Dathomirian<a name="dathomirian"></a>
@@ -153,6 +177,7 @@ Your Dathomirian character has many different attributes that might be useful in
 
 ***Languages.*** Basic, Dathomiri
 
+[Top](#top)
 <hr/>
 
 ## Droid<a name="droid"></a>
@@ -207,6 +232,7 @@ Protocol droids were programmed for diplomacy, often with the knowledge of milli
 
 ***6 Million forms of Communications.*** What kind of protocol droid would be if you didn't know how to communicate properly? As a protocol droid you have just about every language known in the galaxy programmed into you and there is no language you don't know.
 
+[Top](#top)
 <hr/>
 
 ## Dug<a name="dug"></a>
@@ -241,6 +267,7 @@ Your dug character has many different attributes that might be useful in the fie
 
 ***Languages.*** Basic, Dug.
 
+[Top](#top)
 <hr/>
 
 ## Duros<a name="duros"></a>
@@ -276,6 +303,7 @@ Your {race} character has many different attributes that might be useful in the 
 
 ***Languages.***
 
+[Top](#top)
 <hr/>
 
 ## Gammorean<a name="gammorean"></a>
@@ -309,6 +337,7 @@ Your gammorean character has many different attributes that might be useful in t
 
 ***Languages.***
 
+[Top](#top)
 <hr/>
 
 ## Geonosian<a name="geonosian"></a>
@@ -344,6 +373,7 @@ Your geonosian character has many different attributes that might be useful in t
 
 ***Languages.***
 
+[Top](#top)
 <hr/>
 
 ## Gungan<a name="gungan"></a>
@@ -380,6 +410,7 @@ Your gungan character has many different attributes that might be useful in the 
 
 ***Languages.*** Basic, Gungan
 
+[Top](#top)
 <hr/>
 
 ## Human<a name="human"></a>
@@ -415,6 +446,7 @@ Your human character has many different attributes that might be useful in the f
 
 ***Languages.***
 
+[Top](#top)
 <hr/>
 
 ## Jawa<a name="jawa"></a>
@@ -447,6 +479,7 @@ Your Jawa character has many different attributes that might be useful in the fi
 
 ***Languages.*** Basic, Jawaese. Jawas can only speak Jawaese.
 
+[Top](#top)
 <hr/>
 
 ## Kel Dor<a name="kel-dor"></a>
@@ -481,6 +514,7 @@ Your Kel Dor character has many different attributes that might be useful in the
 
 ***Languages.*** Basic, Kel Dorian
 
+[Top](#top)
 <hr/>
 
 ## Lasat<a name="lasat"></a>
@@ -516,6 +550,7 @@ Your lasat character has many different attributes that might be useful in the f
 
 ***Languages.***
 
+[Top](#top)
 <hr/>
 
 ## Miraluka<a name="miraluka"></a>
@@ -553,6 +588,7 @@ Your Miraluka character has many different attributes that might be useful in th
 
 ***Languages.*** Basic, Miralukese.
 
+[Top](#top)
 <hr/>
 
 ## Mon Calamari<a name="mon-calamari"></a>
@@ -588,6 +624,7 @@ Your Mon Calamari character has many different attributes that might be useful i
 
 ***Languages.***
 
+[Top](#top)
 <hr/>
 
 ## Nautolan<a name="nautolan"></a>
@@ -626,12 +663,10 @@ Your nautolan character has many different attributes that might be useful in th
 
 ***Languages.*** Basic, Nautila
 
-<div class='pageNumber auto'></div>
+[Top](#top)
+<hr/>
 
-\page
-
-<img src='https://i.imgur.com/PDZR7Lk.png' width='350px'>
-## Rodian
+## Rodian<a name="rodian"></a>
 
 ### Rodian thing
 
@@ -639,12 +674,12 @@ Your nautolan character has many different attributes that might be useful in th
 ### Rodian Names
 Names
 
-**Male Names: **
+**Male Names:**
 
-**Female Names: **
+**Female Names:**
 
 ### Rodian Traits
-Your {race} character has many different attributes that might be useful in the field:
+Your Rodian character has many different attributes that might be useful in the field:
 
 ***Ability Score Inrease.***
 
@@ -663,12 +698,11 @@ Your {race} character has many different attributes that might be useful in the 
 ***Tool Proficiency.***
 
 ***Languages.***
-<div class='pageNumber auto'></div>
 
-\page
+[Top](#top)
+<hr/>
 
-<img src='https://i.imgur.com/oYkUU8y.png' width='345px'>
-## Togruta
+## Togruta<a name="togruta"></a>
 
 ### Togruta thing
 
@@ -676,12 +710,12 @@ Your {race} character has many different attributes that might be useful in the 
 ### Togruta Names
 Names
 
-**Male Names: **
+**Male Names:**
 
-**Female Names: **
+**Female Names:**
 
 ### Togruta Traits
-Your {race} character has many different attributes that might be useful in the field:
+Your Togruta character has many different attributes that might be useful in the field:
 
 ***Ability Score Inrease.***
 
@@ -700,10 +734,11 @@ Your {race} character has many different attributes that might be useful in the 
 ***Tool Proficiency.***
 
 ***Languages.***
-<div class='pageNumber auto'></div>
 
-\page
-## Trandoshan
+[Top](#top)
+<hr/>
+
+## Trandoshan<a name="trandoshan"></a>
 
 ### Trandoshan thing
 
@@ -711,12 +746,12 @@ Your {race} character has many different attributes that might be useful in the 
 ### Trandoshan Names
 Names
 
-**Male Names: **
+**Male Names:**
 
-**Female Names: **
+**Female Names:**
 
 ### Trandoshan Traits
-Your {race} character has many different attributes that might be useful in the field:
+Your Trandoshan character has many different attributes that might be useful in the field:
 
 ***Ability Score Inrease.***
 
@@ -736,13 +771,10 @@ Your {race} character has many different attributes that might be useful in the 
 
 ***Languages.***
 
-<img src='https://i.imgur.com/gshOuNg.png' width='300px'>
-<div class='pageNumber auto'></div>
+[Top](#top)
+<hr/>
 
-\page
-
-<img src='https://i.imgur.com/oyZlK8B.png' width='340px'>
-## Twi'lek
+## Twi'lek<a name="twilek"></a>
 
 ### Twi'lek thing
 
@@ -755,7 +787,7 @@ Names
 **Female Names: **
 
 ### Twi'lek Traits
-Your {race} character has many different attributes that might be useful in the field:
+Your Twi'lek character has many different attributes that might be useful in the field:
 
 ***Ability Score Inrease.***
 
@@ -774,10 +806,11 @@ Your {race} character has many different attributes that might be useful in the 
 ***Tool Proficiency.***
 
 ***Languages.***
-<div class='pageNumber auto'></div>
 
-\page
-## Weequay
+[Top](#top)
+<hr/>
+
+## Weequay<a name="weequay"></a>
 
 ### Weequay thing
 
@@ -785,12 +818,12 @@ Your {race} character has many different attributes that might be useful in the 
 ### Weequay Names
 Names
 
-**Male Names: **
+**Male Names:**
 
-**Female Names: **
+**Female Names:**
 
 ### Weequay Traits
-Your {race} character has many different attributes that might be useful in the field:
+Your Weequay character has many different attributes that might be useful in the field:
 
 ***Ability Score Inrease.***
 
@@ -810,13 +843,10 @@ Your {race} character has many different attributes that might be useful in the 
 
 ***Languages.***
 
-<img src='https://i.imgur.com/bg9YcPC.png' width='350px'>
-<div class='pageNumber auto'></div>
+[Top](#top)
+<hr/>
 
-\page
-
-<img src='https://i.imgur.com/XDYBijn.png' width='330px'>
-## Wookiee
+## Wookiee<a name="wookiee"></a>
 
 ### Wookiee thing
 
@@ -824,12 +854,12 @@ Your {race} character has many different attributes that might be useful in the 
 ### Wookiee Names
 Names
 
-**Male Names: **
+**Male Names:**
 
-**Female Names: **
+**Female Names:**
 
 ### Wookiee Traits
-Your {race} character has many different attributes that might be useful in the field:
+Your Wookiee character has many different attributes that might be useful in the field:
 
 ***Ability Score Inrease.***
 
@@ -848,10 +878,11 @@ Your {race} character has many different attributes that might be useful in the 
 ***Tool Proficiency.***
 
 ***Languages.***
-<div class='pageNumber auto'></div>
 
-\page
-## Zabrak
+[Top](#top)
+<hr/>
+
+## Zabrak<a name="zabrak"></a>
 The Zabrak, also known as Iridonians when referring to the Zabrak who came from Iridonia, were a carnivorous Near-Human species native to Iridonia, a planet located in the Mid Rim known for its inhospitable terrain and fierce predatory life. They were a species known for having a fierce sense of self-determination and an equally dominant need for independence.
 
 ### Horned Humans
@@ -860,7 +891,6 @@ Zabrak were Near-Human, but had a number of significant physical characteristics
 The horns were one trait shared by the many Zabrak subspecies, which were divided by a number of physical characteristics that differed from subspecies to subspecies. These could include different skin tones (which included peachy white, pure white, yellow, red, tan, brown and black), horn patterns, hair growth (though it should be noted that most Zabraks, unlike Humans, could not grow eyelashes or facial hair – there were some exceptions, such as Maris Brood and Bao-Dur, who had eyebrows) and eye color (which have certain pigmentations that Humans lack, such as purple, yellow, red, and orange).
 
 ### Zabrak Names
-<br style='display:none;'/>
 
 **Male Names:** Aleas, Agen, Bao-Dur, Feral, Gith, Maul, Savage 
 
@@ -884,3 +914,5 @@ Your Zabrak character has many different attributes that might be useful in the 
 ***Horned.*** Due to your horned skull, many people find you to be rather scary. You have advantage on all deception, intimidation, and persuasion checks.
 
 ***Languages.*** Basic, Zabraki
+
+[Top](#top)
